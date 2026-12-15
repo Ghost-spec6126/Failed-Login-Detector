@@ -1,5 +1,4 @@
-# Failed-Login-Detector
-Python script that flags bursts of failed logins by IP
+
 # Failed Login Detector
 
 A Python script that reads an authentication log and flags IP addresses
